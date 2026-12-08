@@ -18,7 +18,7 @@ The framework handles the hard parts — gait coordination, servo control, IMU i
 ## Quaddle mini robot dog — funded on Kickstarter, October 2026
 ![](https://github.com/PetoiCamp/NonCodeFiles/blob/master/gif/quaddleCover.gif?raw=true)
 
-[Quaddle](https://www.kickstarter.com/projects/petoi/quaddle-open-source-desktop-robot-kit/?ref=8t25yj&utm_source=github&utm_medium=code&utm_campaign=github-opencat&utm_content=readme-quaddle-section) is Petoi's newest quadruped, **funded on Kickstarter on October 8, 2026 by 534 backers** — a mini desk robot built on the same OpenCat lineage as Bittle and Nybble.
+[Quaddle](https://www.kickstarter.com/projects/petoi/quaddle-open-source-desktop-robot-kit/?ref=8t25yj&utm_source=github&utm_medium=code&utm_campaign=github-opencat&utm_content=readme-quaddle-section) is Petoi's newest quadruped, **funded on Kickstarter on October 8, 2026; 560 backers have pledged $128,170** — a mini desk robot built on the same OpenCat lineage as Bittle and Nybble.
 
 - Full quadruped running on just **4 servos** instead of the usual 8–12, which forces genuinely different gait-design and leg-coordination solutions to still get all four legs walking, running, and balancing
 - Position-feedback servos — readable, not just drivable — which is what makes **Puppet Mode** possible: hand-guide the legs and record a motion directly, no code required
