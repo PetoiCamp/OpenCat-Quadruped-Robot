@@ -238,7 +238,7 @@ void reaction() {
 #ifdef T_MEOW
       case T_MEOW:  //meow
 #endif
-      case T_BEEP:  //beep(tone, duration): tone 0 is pause. the duration corresponds to 1/duration second
+      case T_BEEP:  //beep(tone, duration): tone <= 0 (0 or -1) is pause. the duration corresponds to 1/duration second
 #ifdef T_TUNER
       case T_TUNER:
 #endif
